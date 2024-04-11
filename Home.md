@@ -2,4 +2,4 @@
 
 Elementos trabajados:
 
-* [Diagrama de contexto] [Modelo de dominio]
+* [Diagrama de contexto](Diagrama de contexto)
