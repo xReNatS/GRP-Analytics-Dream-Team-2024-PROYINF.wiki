@@ -1,4 +1,3 @@
-# Objetivos
 Planificar, diseñar y crear el software requerido por el cliente, es decir, un software intuitivo y eficiente para el análisis de imágenes cardíacas.
 
 * Lograr los resultados propuestos en el proyecto.
