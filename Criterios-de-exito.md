@@ -1,1 +1,1 @@
-poner criterios
+-Triunfar como campeones
