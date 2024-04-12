@@ -1,4 +1,6 @@
-Descripción del modelo:
+## Descripción del modelo:
+El cardiólogo será el único agente que interectuara con el software, entregando el archivo DICOM al sistema para que este pueda leer el archivo y entregar los datos mediante la interfaz de usuario.
+
 ***
 
 
