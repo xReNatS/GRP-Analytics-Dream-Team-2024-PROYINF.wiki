@@ -1,1 +1,1 @@
-poner actores
+El software esta principalmente dirigido a cardiólogos que requiera saber algún dato de un archivo DICOM.
