@@ -1,4 +1,4 @@
-# Wiki del grupo 00
+# Wiki del grupo Analytics Dream Team
 
 Elementos trabajados:
 
