@@ -7,3 +7,4 @@ Elementos trabajados:
 * [Actores relevantes](Actores-relevantes)
 * [Diagrama de contexto](Diagrama-de-contexto)
 * [Modelo de dominio](Modelo-de-dominio)
+* [Historias de usuario](Historias-de-usuario)
