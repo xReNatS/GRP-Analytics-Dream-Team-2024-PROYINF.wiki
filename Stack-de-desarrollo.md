@@ -8,5 +8,9 @@
 ---
 ## Desarrollo y programación de Historia de usuario
 * Para esta primera etapa elegimos la [HU3](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/issues/6) para implementar en código.
-* 
+* Para acceder a la descarga del ejecutable, presionar [aquí]().
+---
+## Obstaculos al momento de la implementación
+* Falta de entendimiento de los archivos DICOM.
+* Búsqueda de como conectar tkinter y los archivos DICOM.
 
