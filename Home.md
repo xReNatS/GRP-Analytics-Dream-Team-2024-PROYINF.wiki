@@ -9,3 +9,4 @@ Elementos trabajados:
 * [Modelo de dominio](Modelo-de-dominio)
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Diseño MVC](Diseño-MVC)
+* [Stack de desarrollo](Stack-de-desarrollo)
