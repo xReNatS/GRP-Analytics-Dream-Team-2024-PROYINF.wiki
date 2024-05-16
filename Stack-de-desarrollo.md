@@ -4,6 +4,7 @@
 ---
 ## Ejecución del programa
 * El programa se encuentra en un ejecutable ".exe", por lo que, solo se requerira hacer doble click sobre el icono para poder abrir el programa.
+* Al momento de descarga y ejecución del programa, este arroja advertencias de posible virus. No se ha puesto ningun software malicioso, es algo que aun se esta trabajando.
 ---
 ## Desarrollo y programación de Historia de usuario
 * Para esta primera etapa elegimos la [HU3](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/issues/6) para implementar en código.
