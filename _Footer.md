@@ -1,3 +1,3 @@
-![DS-1(2)](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/assets/93949805/a29d6361-3ef4-4dd7-b6a9-37f67870151a)
-![DS-2](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/assets/93949805/db10f065-c877-44f8-9cfa-f1ddc2cb4897)
-![DS-3](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/assets/93949805/b7faccfb-c0c0-4b36-b3ef-2238c7e3ad28
+![DS-12](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/assets/85175558/eb62f0a5-396c-45a2-ba2c-cf5c1cc296d1)
+![DS-2](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/assets/85175558/7951f8c0-8145-4d48-92a0-6f8fb760ac76)
+![DS-3](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/assets/85175558/174351ba-5974-4f7e-97ab-5349e875278d)
