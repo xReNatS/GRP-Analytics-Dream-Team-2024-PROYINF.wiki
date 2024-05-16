@@ -3,7 +3,7 @@
 * Para la creación de la interfaz de usuario y executable de la App utilizamos las librerias de Python, [Tkinter](https://docs.python.org/es/3/library/tkinter.html) y [Pyinstaller](https://pyinstaller.org/en/stable/), respectivamente.
 ---
 ## Ejecución del programa
-* El programa se encuentra en un ejecutable ".exe", por lo que, solo se requerira hacer doble click sobre el icono para poder abrir el programa.
+* El programa se encuentra en un ejecutable ".exe", por lo que, solo se requerira hacer doble click sobre el icono para poder abrir el programa (actualmente aún no hemos podido crear exitosamente el ejecutable, pero se adjuntan imágenes del programa en el siguiente [link](https://drive.google.com/drive/folders/12ehyVg43Ym6FuP-r2PiIgXE5Mse-qME1?usp=sharing), revisar versión 3 de los prototipos).
 * Al momento de descarga y ejecución del programa, este arroja advertencias de posible virus. No se ha puesto ningun software malicioso, es algo que aun se esta trabajando.
 ---
 ## Desarrollo y programación de Historia de usuario
@@ -13,4 +13,5 @@
 ## Obstaculos al momento de la implementación
 * Falta de entendimiento de los archivos DICOM.
 * Búsqueda de como conectar tkinter y los archivos DICOM.
+* Creación del ejecutable.
 
