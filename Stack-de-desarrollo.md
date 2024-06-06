@@ -8,7 +8,7 @@
 ---
 ## Desarrollo y programación de Historia de usuario
 * Para esta primera etapa elegimos la [HU3](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/issues/6) para implementar en código.
-* Para acceder a la descarga del ejecutable, presionar [aquí.](https://www.mediafire.com/file/u9bnlk8p4t1kdi9/app.exe/file)
+* Para acceder a la descarga del ejecutable, presionar [aquí.](https://www.mediafire.com/file/eayzw87va9uc4px/ANALYTICS_DREAM_APP_v1.2.exe/file)
 ---
 ## Obstaculos al momento de la implementación
 * Falta de entendimiento de los archivos DICOM.
