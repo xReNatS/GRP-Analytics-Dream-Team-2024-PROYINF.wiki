@@ -19,7 +19,7 @@ Además existen ciertos detalles los cuales falta refinar, por ejemplo, si quier
 
 A pesar de estos ultimos detalles cumplimos con todas las expectativas y objetivos previstos para el software, con lo cual podemos concluir que nuestro desarrollo del proyecto fue un éxito.
 
-Puntos influyentes en la realizacion del proyecto:
+### **Puntos influyentes en la realizacion del proyecto:**
 
 * Disponibilidad de tiempo para desarrollar la aplicación. 
 * Comunicación con el cliente. 
