@@ -10,3 +10,5 @@ Elementos trabajados:
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Diseño MVC](Diseño-MVC)
 * [Stack de desarrollo](Stack-de-desarrollo)
+* [Servicios](Servicios)
+* [Resultados finales](Resultados_finales)
