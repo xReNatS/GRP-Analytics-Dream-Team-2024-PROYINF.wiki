@@ -21,6 +21,7 @@ A pesar de estos ultimos detalles cumplimos con todas las expectativas y objetiv
 
 Puntos influyentes en la realizacion del proyecto:
 
-*Tiempo 
-*Comunicación con el cliente 
-*aAprendizaje de nuevas herramientas para el diseño 
+* Disponibilidad de tiempo para desarrollar la aplicación. 
+* Comunicación con el cliente. 
+* Aprendizaje de nuevas herramientas para el diseño.
+* Referencias de otras aplicaciones ya hechas.
