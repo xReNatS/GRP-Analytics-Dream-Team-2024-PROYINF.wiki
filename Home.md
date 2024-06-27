@@ -11,4 +11,4 @@ Elementos trabajados:
 * [Diseño MVC](Diseño-MVC)
 * [Stack de desarrollo](Stack-de-desarrollo)
 * [Servicios](Servicios)
-* [Resultados finales](Resultados_Finales)
+* [Resultados finales](Resultados-Finales)
