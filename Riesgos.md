@@ -40,7 +40,7 @@ Objetivo afectado: Funcionalidad del software.
 * Medida de mitigación: Prevención → Realizar pruebas adicionales para identificar y corregir el error, asegurando controles adicionales para el cambio de archivo.
 * Estado del riesgo: Activo y no mitigado → Aunque se reconoce el problema, aún no se ha corregido.
 
-### **Gestión de Proyectos**
+### **Gestión de Proyecto**
 
 Riesgo: Falta de tiempo suficiente para el desarrollo completo del software.
 
