@@ -2,6 +2,8 @@
 
 Elementos trabajados:
 
+## Parte 1
+
 * [Objetivos](Objetivos)
 * [Criterios de exito](Criterios-de-exito)
 * [Actores relevantes](Actores-relevantes)
@@ -12,4 +14,7 @@ Elementos trabajados:
 * [Stack de desarrollo](Stack-de-desarrollo)
 * [Servicios](Servicios)
 * [Resultados finales](Resultados-Finales)
+
+## Parte 2
+
 * [Riesgos](Riesgos)
