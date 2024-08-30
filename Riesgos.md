@@ -11,7 +11,7 @@ Riesgo: Manipulación insegura de datos en los archivos DICOM para agregar comen
 Objetivo afectado: Seguridad de datos.
 
 * Impacto: Alto → Al manipular los datos en archivos DICOM puede verse afectada la integridad del archivo y la confidencialidad de la información médica del paciente.
-*Probabilidad: Media → Aunque se ha evitado la implementación insegura hasta ahora, cualquier intento futuro podría llevar a fallos críticos.
+* Probabilidad: Media → Aunque se ha evitado la implementación insegura hasta ahora, cualquier intento futuro podría llevar a fallos críticos.
 * Medida de mitigación: Prevención → Investigar y utilizar bibliotecas especializadas para manipular datos DICOM de manera segura, realizando validaciones estrictas antes de guardar comentarios.
 * Estado del riesgo: Activo y no mitigado → Este riesgo es conocido, pero aún no se han implementado medidas efectivas para mitigarlo.
 
@@ -22,7 +22,7 @@ Riesgo: Desarrollo de un .exe en lugar de una aplicación web.
 Objetivo afectado: Compatibilidad, accesibilidad y cumplimiento de requisitos del cliente.
 
 * Impacto: Alto → Tener un .exe en lugar de una aplicación web limita el acceso a usuarios de diferentes sistemas operativos y dispositivos, afectando la usabilidad y cumplimiento de los requisitos del cliente.
-*Probabilidad: Alta → El riesgo ya se ha materializado, pues se entregó un .exe en el anterior proyecto y ahora debe ser una aplicación web.
+* Probabilidad: Alta → El riesgo ya se ha materializado, pues se entregó un .exe en el anterior proyecto y ahora debe ser una aplicación web.
 * Medida de mitigación: Corrección del riesgo → Rediseñar el software como una aplicación web para cumplir con los requisitos del cliente y mejorar la accesibilidad.
 * Estado del riesgo: Activo y no mitigado → Este riesgo está presente y no se han tomado medidas correctivas para alinearse con los requerimientos originales.
 Activo y mitigado → Se es consciente del riesgo y se han diseñado planes para trabajar en la aplicación web.
