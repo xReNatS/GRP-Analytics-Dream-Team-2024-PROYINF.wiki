@@ -6,6 +6,19 @@ Al ser un programa de escritorio que fue planificado y desarrollado para el sist
 
 ***
 
+### **Portabilidad** 
+
+Riesgo: Al ser un programa de escritorio desarrollado exclusivamente para Windows, si el cliente utiliza un sistema operativo diferente, no podrá utilizar el software. Esto implica que no se cumplirían los requisitos mínimos de uso ni se alcanzaría la satisfacción del cliente.
+
+Objetivo afectado: Compatibilidad y satisfacción del cliente.
+
+* Impacto: Alto → Si el software no puede ser utilizado en sistemas operativos diferentes a Windows, la aplicación no tiene sentido y no cumpliría con los requisitos del cliente.
+* Probabilidad: Media → Aunque Windows es el sistema operativo más usado (alrededor del 70% de los usuarios de PCs), hay una probabilidad de que el cliente pueda usar un sistema operativo diferente.
+* Medida de mitigación: Corrección del riesgo → Migrar el proyecto a una aplicación web, lo que permitirá el uso de la aplicación en diversos dispositivos y sistemas operativos, mejorando así la accesibilidad y cumplimiento de requisitos.
+* Estado del riesgo: Activo y no mitigado → El riesgo es conocido, y aunque se planea migrar a una solución web, aún no se ha implementado la corrección.
+
+***
+
 ### **Tecnológico** 
 
 Riesgo: Manipulación insegura de datos en los archivos DICOM para agregar comentarios.
