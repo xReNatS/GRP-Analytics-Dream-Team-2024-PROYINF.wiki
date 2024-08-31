@@ -17,6 +17,6 @@ Elementos trabajados:
 
 ## Parte 2
 
-* [Riesgos](Riesgos)
 * [Estado de alphas](Estado-de-alphas)
 * [Alphas más importantes](Alphas-más-importantes)
+* [Riesgos](Riesgos)
