@@ -19,20 +19,6 @@ Objetivo afectado: Seguridad de datos.
 
 ***
 
-### **Tecnológico** 
-
-Riesgo: Desarrollo de un .exe en lugar de una aplicación web.
-
-Objetivo afectado: Compatibilidad, accesibilidad y cumplimiento de requisitos del cliente.
-
-* Impacto: Alto → Tener un .exe en lugar de una aplicación web limita el acceso a usuarios de diferentes sistemas operativos y dispositivos, afectando la usabilidad y cumplimiento de los requisitos del cliente.
-* Probabilidad: Alta → El riesgo ya se ha materializado, pues se entregó un .exe en el anterior proyecto y ahora debe ser una aplicación web.
-* Medida de mitigación: Corrección del riesgo → Rediseñar el software como una aplicación web para cumplir con los requisitos del cliente y mejorar la accesibilidad.
-* Estado del riesgo: Activo y no mitigado → Este riesgo está presente y no se han tomado medidas correctivas para alinearse con los requerimientos originales.
-Activo y mitigado → Se es consciente del riesgo y se han diseñado planes para trabajar en la aplicación web.
-
-***
-
 ### **Calidad**
 
 Riesgo: Error al cambiar de archivo DICOM al cerrar la ventana de información.
