@@ -20,5 +20,6 @@ Elementos trabajados:
 * [Estado de alphas](Estado-de-alphas)
 * [Alphas más importantes](Alphas-más-importantes)
 * [Riesgos](Riesgos)
+* [Objetivos y Criterios de éxito](Objetivos-Criterios-de-éxito)
 * [Historias de usuario](Historias-de-usuario)
 * [Historia de usuario de mayor prioridad HU1](Historias-de-usuario-mayor-prioridad)
