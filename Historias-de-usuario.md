@@ -7,6 +7,8 @@ con conexión a internet, sin la necesidad de instalaciones locales
 
 * Criterios de aceptación: 
 
--Dado un médico, este debe poder acceder a través de un navegador web desde un computador
+-Dado un médico, este debe poder acceder a través de un navegador web desde un computador.
 
--Los usuarios deben poder acceder a través de aplicaciones móviles 
+-Los usuarios deben poder acceder a través de aplicaciones móviles.
+***
+## Historia de usuario 2 (Autentificación):
