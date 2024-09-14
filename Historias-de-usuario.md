@@ -6,5 +6,6 @@ los usuarios, como médicos y personal, pueda acceder al software desde cualquie
 con conexión a internet, sin la necesidad de instalaciones locales
 
 * Criterios de aceptación: 
-# Dado un médico, este debe poder acceder a través de un navegador web desde un computador
-# Los usuarios deben poder acceder a través de aplicaciones móviles 
+
+- Dado un médico, este debe poder acceder a través de un navegador web desde un computador
+- Los usuarios deben poder acceder a través de aplicaciones móviles 
