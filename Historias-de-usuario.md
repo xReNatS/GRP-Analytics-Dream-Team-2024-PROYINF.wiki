@@ -1,7 +1,7 @@
 ## Historia de Usuario 1 (Traspaso a aplicación web):
 
-Como médico usuario del software, quiero que este pueda ser accedido través de una aplicacion web.
-Una aplicación web permitira a los usuarios tener un mejor acceso al software, para que 
+Como médico usuario del software, quiero que este pueda ser accedido través de una aplicación web.
+Una aplicación web permitirá a los usuarios tener un mejor acceso al software, para que 
 los usuarios, como médicos y personal, pueda acceder al software desde cualquier dispositivo
 con conexión a internet, sin la necesidad de instalaciones locales
 
@@ -41,7 +41,7 @@ Como profesional médico, quiero herramientas para medir dimensiones anatómicas
 
 * Criterios de aceptación:
 
--Dado un usuario que analiza la imagen, la aplicacion debe permitir el uso de herramientas de medición, como lineas para hacer mediciones.
+-Dado un usuario que analiza la imagen, la aplicación debe permitir el uso de herramientas de medición, como líneas para hacer mediciones.
 
 -Si el usuario modifica una medición, el sistema recalcule en tiempo real las estadísticas básicas sin atrasos.
 ***
