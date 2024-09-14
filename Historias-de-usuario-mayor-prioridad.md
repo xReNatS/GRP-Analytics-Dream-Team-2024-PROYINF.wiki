@@ -2,7 +2,7 @@ Como grupo decidimos que la HU de mayor prioridad corresponde a la que solicita 
 
 ### El código desarrollado para cumplir con esta HU se encuentra adjuntado a continuación: ###
 
-[asd](https://www.youtube.com/)
+[Código Aquí](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/tree/main/Código%20HU%20mayor%20prioridad)
 
 ### Tareas: ###
 **1.**  Descargar, comenzar y configurar un proyecto base en el framework '**Django**'
