@@ -31,6 +31,27 @@ para que pueda analizar de manera más precisa y detallada la estructura anatóm
 
 * Criterios de aceptación: 
 
-- Dado un usuario de la web, este debe poder seleccionar y alternar entre las vistas individuales de los tres planos.
+-Dado un usuario de la web, este debe poder seleccionar y alternar entre las vistas individuales de los tres planos.
 
-- Dado un usuario de la web, este debe poder navegar de manera fluida por las diferentes secciones de cada plano.
+-Dado un usuario de la web, este debe poder navegar de manera fluida por las diferentes secciones de cada plano.
+***
+## Historia de usuario 4 (Herramientas de medición anatómica):
+
+Como profesional médico, quiero herramientas para medir dimensiones anatómicas (líneas, polígonos, ángulos) en las imágenes, para que pueda obtener estadísticas básicas como área, perímetro, y ángulos de las regiones de interés, ayudándome a evaluar estructuras anatómicas.
+
+* Criterios de aceptación:
+
+-Dado un usuario que analiza la imagen, la aplicacion debe permitir el uso de herramientas de medición, como lineas para hacer mediciones.
+
+-Si el usuario modifica una medición, el sistema recalcule en tiempo real las estadísticas básicas sin atrasos.
+***
+## Historia de usuario 5 (Filtros de imagen):
+
+Como radiólogo, quiero herramientas para ajustar el contraste, aplicar un filtro de imagen en negativo y utilizar diferentes mapas de colores,
+para que pueda mejorar la visibilidad de las estructuras anatómicas y resaltar áreas específicas que me ayuden en el diagnóstico.
+
+* Criterios de aceptación:
+
+-Dado que el usuario esta viendo una imagen médica, al ajustar los contrastes y brillos, entonces la imagen se debe actualizar en tiempo real.
+
+-Dado un usuario, este pueda seleccionar un filtro de imagen en negativo o cambiar colores.
