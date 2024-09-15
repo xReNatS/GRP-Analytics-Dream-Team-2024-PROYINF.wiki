@@ -23,7 +23,7 @@ Elementos trabajados:
 * [Objetivos y Criterios de éxito](Objetivos-Criterios-de-éxito)
 * [Actores relevantes](Actores-relevantes-actualizado)
 * [Diagrama de contexto actualizado](Diagrama-de-contexto-actualizado)
-* [Modelo de dominio](Modelo-de-dominio-actualizado)
+* [Modelo de dominio actualizado](Modelo-de-dominio-actualizado)
 * [Proceso descrito cliente](Proceso-descrito-cliente)
 * [Historias de usuario](Historias-de-usuario)
 * [Historia de usuario de mayor prioridad HU1](Historias-de-usuario-mayor-prioridad)
