@@ -1,4 +1,4 @@
-Como grupo decidimos que la HU de mayor prioridad corresponde a la que solicita acceder a la aplicación a través de una plataforma web, esto debido a que el traslado desde la aplicación local es la base elemental para poder continuar el proyecto e implementar las nuevas funcionalidades en su nuevo formato web.
+Como grupo decidimos que la HU de mayor prioridad corresponde a la que solicita acceder a la aplicación a través de una plataforma web, esto debido a que el traslado desde la aplicación local es la base elemental para poder continuar el proyecto e implementar las nuevas funcionalidades que nos solicitan en su nuevo formato de manera más accesible.
 
 ### El código desarrollado para cumplir con esta HU se encuentra adjuntado a continuación: ###
 
