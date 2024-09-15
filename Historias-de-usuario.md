@@ -17,7 +17,7 @@ con conexión a internet, sin la necesidad de instalaciones locales
 
 ### Nivel de Planning Poker:
 
-*  Nivel 9: Al tener que pasar de una aplicación de escritorio a una aplicación web, esto implica aprender frameworks, y en caso de requerirlo, lenguajes de programación, los que requieren de tiempo para ser aprendidos y comprendidos a fin de empezar a adaptar la aplicación. Además al traspasar el código fuente a la aplicación web, ocurren errores y problemas que deben ser resueltos para poder adaptar el software.
+*  **Nivel 9**: Al tener que pasar de una aplicación de escritorio a una aplicación web, esto implica aprender frameworks, y en caso de requerirlo, lenguajes de programación, los que requieren de tiempo para ser aprendidos y comprendidos a fin de empezar a adaptar la aplicación. Además al traspasar el código fuente a la aplicación web, ocurren errores y problemas que deben ser resueltos para poder adaptar el software.
 
 ***
 ## Historia de usuario 2 (Autentificación):
@@ -35,7 +35,7 @@ diciendo que espere 5 min, a modo de seguridad.
 
 ### Nivel de Planning Poker:
 
-* Nivel 5: El proceso de creación de login es algo con lo que al menos ya hemos trabajado anteriormente, por lo que, no es tan complejo de aplicar, pero requiere de tiempo para el diseño en el frontend e implementación de esta en el backend.
+* **Nivel 5**: El proceso de creación de login es algo con lo que al menos ya hemos trabajado anteriormente, por lo que, no es tan complejo de aplicar, pero requiere de tiempo para el diseño en el frontend e implementación de esta en el backend.
 
 ***
 ## Historia de usuario 3 (Visualización en tres planos):
@@ -51,7 +51,7 @@ para que pueda analizar de manera más precisa y detallada la estructura anatóm
 
 ### Nivel de Planning Poker:
 
-* Nivel 9: Nuestra aplicación hasta ahora habia soportado visualizar solo una imagen a la vez, por lo que, generar una representación en 3d es un gran salto de complejidad, que de primeras nos va a tomar tiempo de entender y aplicar, lo que conlleva un largo tiempo de aprendizaje y de corrección de errores.
+* **Nivel 9**: Nuestra aplicación hasta ahora habia soportado visualizar solo una imagen a la vez, por lo que, generar una representación en 3d es un gran salto de complejidad, que de primeras nos va a tomar tiempo de entender y aplicar, lo que conlleva un largo tiempo de aprendizaje y de corrección de errores.
 
 ***
 ## Historia de usuario 4 (Herramientas de medición anatómica):
@@ -66,7 +66,7 @@ Como profesional médico, quiero herramientas para medir dimensiones anatómicas
 
 ### Nivel de Planning Poker:
 
-* Nivel nivel 8: Al igual que la historia anterior se requiere de un tiempo considerable para poder entender como funciona y se aplica la matemática para las radiografias para posteriormente códificar los distintos requerimientos. 
+* **Nivel 8**: Al igual que la historia anterior se requiere de un tiempo considerable para poder entender como funciona y se aplica la matemática para las radiografias para posteriormente códificar los distintos requerimientos. 
 
 ***
 ## Historia de usuario 5 (Filtros de imagen):
@@ -82,4 +82,4 @@ para que pueda mejorar la visibilidad de las estructuras anatómicas y resaltar 
 
 ### Nivel de Planning Poker:
 
-* Nivel 9: Sumandose a las historias anteriores la dificultad radica en la complejidad de aplicar las distintas funciones, buscando que estas sean precisas, útilies y fáciles de usar para el usuario, de modo que la codificación se vuelve más extensa y complicada.
+* **Nivel 9**: Sumandose a las historias anteriores la dificultad radica en la complejidad de aplicar las distintas funciones, buscando que estas sean precisas, útilies y fáciles de usar para el usuario, de modo que la codificación se vuelve más extensa y complicada.
