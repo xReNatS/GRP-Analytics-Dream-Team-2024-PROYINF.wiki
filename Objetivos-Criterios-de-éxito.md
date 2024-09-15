@@ -2,7 +2,7 @@
 
 ### Mejorar la accesibilidad, compatibilidad y eficiencia
 
-* El software debe estar disponible como una aplicación web para que se pueda usar en cualquier computadora o notebook. Esto elimina las limitaciones de portabilidad y permite a los médicos profesionales realizar análisis más eficientes, agilizando el acceso a la información desde cualquier lugar.
+* El software debe estar disponible como una aplicación web para que se pueda usar en cualquier computadora o notebook. Esto elimina las limitaciones de portabilidad y permite a los médicos especialistas realizar análisis más eficientes, agilizando el acceso a la información desde cualquier lugar.
 * Incluir visualización avanzada en 3D y herramientas de análisis de imagen, como volúmenes ortogonales en tres direcciones (ejes XYZ) y la capacidad de medir dimensiones anatómicas (líneas, polígonos, ángulos).
 
 ### Cumplir con normativas y estándares de seguridad
