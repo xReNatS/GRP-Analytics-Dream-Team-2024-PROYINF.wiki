@@ -17,8 +17,6 @@
 ### Escalabilidad y flexibilidad
 
 * Asegurarse de que aplicación web que pueda actualizarse fácilmente e integrarse con nuevas funcionalidades o APIs médicas que brinden un análisis mejorado.
-* Generar MIP (Maximum Intensity Projection) y rotación 3D para permitir análisis avanzados de las imágenes médicas.
-* Incluir Multiplanar Reformatting (MPR), permitiendo cambiar la orientación de las imágenes en tiempo real para un análisis anatómico más completo.
 ***
 ## Criterios de éxito
 
