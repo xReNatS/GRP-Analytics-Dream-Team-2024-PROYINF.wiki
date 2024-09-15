@@ -27,4 +27,3 @@ Elementos trabajados:
 * [Proceso descrito cliente](Proceso-descrito-cliente)
 * [Historias de usuario](Historias-de-usuario)
 * [Historia de usuario de mayor prioridad HU1](Historias-de-usuario-mayor-prioridad)
-* [Estimación Planning Pocker](Planning-Pocker)
