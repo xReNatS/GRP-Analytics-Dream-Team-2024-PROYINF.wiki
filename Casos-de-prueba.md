@@ -33,18 +33,3 @@ En ambos endpoints se prefiere el uso del método POST sobre el GET debido a la 
 - Contexto de ejecución: Usuario desbloqueado tras el tiempo de espera dado.
 
 ***
-
-## Validación de archivos DICOM
-**Función:** Verificar si el sistema recibe y muestra un archivo DICOM de forma correcta, y rechaza el archivo en caso de no serlo.
-
-**Escenario 1: Lectura correcta del archivo DICOM**
-- Input: Usuario selecciona un archivo DICOM y oprime la opción subir.
-- Salida esperada: Muestra la información de la cabecera del archivo, incluyendo a la imagen.
-- Contexto de ejecución: Usuario médico queriendo visualizar el archivo.
-
-**Escenario 2: Lectura de otro archivo**
-- Input: Usuario selecciona un archivo distinto al DICOM y oprime la opción subir.
-- Salida esperada: Muestra un mensaje que indica que la lectura del archivo ha sido fallida.
-- Contexto de ejecución: Usuario médico queriendo visualizar un archivo distinto al DICOM.
-
-***
