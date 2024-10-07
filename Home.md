@@ -28,3 +28,4 @@ Elementos trabajados:
 * [Historias de usuario](Historias-de-usuario)
 * [Historia de usuario de mayor prioridad HU1](Historias-de-usuario-mayor-prioridad)
 * [Descomposición HU2 (Autentificación)](Descomposicion-HU2)
+* [Casos de prueba] (Casos-de-prueba)
