@@ -4,7 +4,7 @@
 
 En ambos endpoints se prefiere el uso del método POST sobre el GET debido a la sensibilidad de los datos enviados, asegurando una mayor seguridad al no hacerlo mediante URL, además que es el método más adecuado para manejar solicitudes que cambien el estado del servidor, como viene siendo el inicio de sesión en este caso.
 
-### Autenticación de usuario
+## Autenticación de usuario
 **Función:** Verificar si el sistema permite la autenticación correcta ante un usuario válido y el rechazo ante uno inválido.
 
 **Escenario 1: Autenticación exitosa**
@@ -17,7 +17,9 @@ En ambos endpoints se prefiere el uso del método POST sobre el GET debido a la 
 - Salida esperada: Acceso denegado (código HTTP 401 o 403)
 - Contexto de ejecución: Usuario aún no registrado o contraseña erronea.
 
-### Control de intentos fallidos
+***
+
+## Control de intentos fallidos
 **Función:** Verificar si el sistema bloquea un usuario ante 5 intentos fallidos.
 
 **Escenario 1: Intentos fallidos excedidos**
@@ -30,7 +32,9 @@ En ambos endpoints se prefiere el uso del método POST sobre el GET debido a la 
 - Salida esperada: Acceso válido (código HTTP 200 o 302) o denegado (código HTTP 401 o 403)
 - Contexto de ejecución: Usuario desbloqueado tras el tiempo de espera dado.
 
-### Validación de archivos DICOM
+***
+
+## Validación de archivos DICOM
 **Función:** Verificar si el sistema recibe y muestra un archivo DICOM de forma correcta, y rechaza el archivo en caso de no serlo.
 
 **Escenario 1: Lectura correcta del archivo DICOM
@@ -42,3 +46,5 @@ En ambos endpoints se prefiere el uso del método POST sobre el GET debido a la 
 - Input: Usuario selecciona un archivo distinto al DICOM y oprime la opción subir.
 - Salida esperada: Muestra un mensaje que indica que la lectura del archivo ha sido fallida.
 - Contexto de ejecución: Usuario médico queriendo visualizar un archivo distinto al DICOM.
+
+***
