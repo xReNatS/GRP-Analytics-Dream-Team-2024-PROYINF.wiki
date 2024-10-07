@@ -27,3 +27,4 @@ Elementos trabajados:
 * [Proceso descrito cliente](Proceso-descrito-cliente)
 * [Historias de usuario](Historias-de-usuario)
 * [Historia de usuario de mayor prioridad HU1](Historias-de-usuario-mayor-prioridad)
+* [Descomposición HU2 (Autentificación)](Descomposicion-HU2)
