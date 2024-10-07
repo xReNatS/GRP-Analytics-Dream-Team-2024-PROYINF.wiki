@@ -15,7 +15,7 @@ En ambos endpoints se prefiere el uso del método POST sobre el GET debido a la 
 **Escenario 2: Autenticación fallida**
 - Input: Usuario o contraseña inválidos
 - Salida esperada: Acceso denegado (código HTTP 401 o 403)
-- Contexto de ejecución: Usuario aún no registrado o contraseña erronea
+- Contexto de ejecución: Usuario aún no registrado o contraseña erronea.
 
 ### Control de intentos fallidos
 **Función:** Verificar si el sistema bloquea un usuario ante 5 intentos fallidos.
@@ -29,3 +29,16 @@ En ambos endpoints se prefiere el uso del método POST sobre el GET debido a la 
 - Input: Usuario intenta iniciar sesión después de esperar los 5 minutos de bloqueo
 - Salida esperada: Acceso válido (código HTTP 200 o 302) o denegado (código HTTP 401 o 403)
 - Contexto de ejecución: Usuario desbloqueado tras el tiempo de espera dado.
+
+### Validación de archivos DICOM
+**Función:** Verificar si el sistema recibe y muestra un archivo DICOM de forma correcta, y rechaza el archivo en caso de no serlo.
+
+**Escenario 1: Lectura correcta del archivo DICOM
+- Input: Usuario selecciona un archivo DICOM y oprime la opción subir.
+- Salida esperada: Muestra la información de la cabecera del archivo, incluyendo a la imagen.
+- Contexto de ejecución: Usuario médico queriendo visualizar el archivo.
+
+**Escenario 2: Lectura de otro archivo
+- Input: Usuario selecciona un archivo distinto al DICOM y oprime la opción subir.
+- Salida esperada: Muestra un mensaje que indica que la lectura del archivo ha sido fallida.
+- Contexto de ejecución: Usuario médico queriendo visualizar un archivo distinto al DICOM.
