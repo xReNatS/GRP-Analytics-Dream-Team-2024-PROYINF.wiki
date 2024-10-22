@@ -1,4 +1,4 @@
-## Preocupación 1: Desempeño
+## Concern 1: Desempeño
 
 El cliente necesita que la aplicación web responda rápidamente cuando el usuario interactúa, como al cargar y mostrar la cabecera de los archivos DICOM, sin demoras visibles, sin importar cuántos usuarios estén conectados al mismo tiempo o la complejidad de las tareas.
 
@@ -12,7 +12,7 @@ Si los usuarios experimentan tiempos de espera largos, sería necesario hacer aj
 
 ---
 
-## Preocupación 2: Seguridad
+## Concern 2: Seguridad
 
 Los archivos DICOM contienen información médica confidencial, por lo que la seguridad es una prioridad para el cliente. Es necesario garantizar la autenticidad, integridad y privacidad de estos datos.
 
@@ -22,7 +22,7 @@ Si la aplicación no utiliza una conexión segura (HTTPS) o un sistema de autent
 
 ---
 
-## Preocupación 3: Escalabilidad
+## Concern 3: Escalabilidad
 
 El cliente espera que, con el tiempo, la cantidad de usuarios y archivos DICOM crezca, por lo que necesita que la aplicación pueda manejar ese aumento sin que el rendimiento se vea afectado.
 
