@@ -1,7 +1,3 @@
-Aquí tienes el texto reescrito de manera más sencilla y natural:
-
----
-
 ## Preocupación 1: Desempeño
 
 El cliente necesita que la aplicación web responda rápidamente cuando el usuario interactúa, como al cargar y mostrar la cabecera de los archivos DICOM, sin demoras visibles, sin importar cuántos usuarios estén conectados al mismo tiempo o la complejidad de las tareas.
