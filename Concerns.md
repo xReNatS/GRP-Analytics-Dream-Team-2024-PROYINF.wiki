@@ -1,29 +1,41 @@
-## Concern 1
+Aquí tienes el texto reescrito de manera más sencilla y natural:
 
-1.- Identificación de 3 concerns importantes del cliente que impacten atributos de calidad y decisiones de arquitectura:
-Desempeño (Performance): El cliente necesita que la aplicación web visualice rápidamente los datos de los archivos DICOM, especialmente cuando se manejan archivos grandes. El procesamiento de la cabecera DICOM y la carga de los datos debe ser eficiente.
+---
 
-Seguridad (Security): Dado que los archivos DICOM contienen datos médicos confidenciales, el cliente prioriza la protección de la información y el cumplimiento de normativas como HIPAA (en caso de estar en un contexto regulado). Debe asegurarse la autenticidad, integridad y privacidad de los datos.
+## Preocupación 1: Desempeño
 
-Escalabilidad (Scalability): El cliente anticipa un crecimiento en el número de usuarios y en la cantidad de archivos DICOM que serán manejados por la aplicación, por lo que necesita una solución que pueda escalar sin afectar el rendimiento.
+El cliente necesita que la aplicación web responda rápidamente cuando el usuario interactúa, como al cargar y mostrar la cabecera de los archivos DICOM, sin demoras visibles, sin importar cuántos usuarios estén conectados al mismo tiempo o la complejidad de las tareas.
 
-2.- Explicación de los concerns y cómo impactan las decisiones arquitectónicas:
-Desempeño: La naturaleza pesada de los archivos DICOM puede afectar la rapidez con la que se procesan y se muestran los datos en la web. Este concern influye en la elección de tecnologías de backend para la lectura de archivos, la capacidad de procesamiento en el servidor, y la manera en que los datos se cargan (carga diferida, fragmentada, etc.). También podría implicar el uso de tecnologías como caching en el servidor o en el navegador para optimizar tiempos de respuesta.
+Es importante que la interfaz de usuario sea ágil para ofrecer una buena experiencia, especialmente porque la aplicación viene de una versión de escritorio donde los usuarios probablemente estaban acostumbrados a respuestas casi instantáneas.
 
-Seguridad: La exposición de datos sensibles en la web introduce riesgos. Se deben tomar decisiones de arquitectura que incluyan encriptación de datos en tránsito y en reposo, autenticación robusta, control de acceso basado en roles, y posiblemente mecanismos de auditoría. Las tecnologías de seguridad como HTTPS, OAuth, y cifrado de archivos serán clave en esta decisión.
+Si los usuarios experimentan tiempos de espera largos, sería necesario hacer ajustes. Estos cambios podrían incluir optimizar cómo el sistema gestiona las solicitudes y cómo muestra la información, asegurando que las acciones más importantes se realicen sin demoras.
 
-Escalabilidad: La arquitectura debe ser diseñada para manejar un aumento en el tráfico y el número de archivos DICOM. Esto podría requerir una arquitectura distribuida con balanceo de carga, utilización de microservicios, y escalabilidad horizontal para garantizar que la aplicación pueda manejar picos de usuarios sin degradación del servicio.
+### **Trade-off**
 
-3.- Análisis del diseño y cambios necesarios para abordar los concerns:
-Desempeño: Si el diseño actual no incluye técnicas para manejar grandes volúmenes de datos DICOM de manera eficiente (por ejemplo, procesamiento asíncrono, uso de Web Workers en frontend), se podrían observar problemas de lentitud. Para mejorar el desempeño, se podría implementar carga diferida de los archivos DICOM (solo cargar la cabecera al inicio y el contenido bajo demanda) y utilizar caching en el navegador para archivos accedidos con frecuencia.
+**Desempeño vs. Seguridad**: Aquí hay un compromiso entre mantener un buen nivel de seguridad y lograr un rendimiento rápido. Usar encriptación fuerte para proteger los datos puede hacer más lento el proceso de lectura de los archivos DICOM. Si no se gestiona bien, priorizar la seguridad podría afectar la velocidad de la aplicación, lo que puede ser frustrante para los usuarios. Sin embargo, descuidar la seguridad en favor de un mejor desempeño puede tener consecuencias serias, como problemas legales o violaciones de privacidad.
 
-Seguridad: Si la aplicación no está utilizando una conexión HTTPS o no implementa autenticación robusta, sería vulnerable a ataques. Para mejorar, sería necesario encriptar los archivos DICOM tanto en tránsito como en reposo, implementar autenticación multifactorial y asegurar que se cumpla con normativas de privacidad de datos (HIPAA o GDPR, dependiendo de la jurisdicción).
+---
 
-Escalabilidad: Si el diseño actual no contempla la capacidad de escalar horizontalmente, la aplicación podría fallar bajo una alta carga de usuarios. Sería recomendable utilizar un servicio en la nube con balanceo de carga y escalabilidad automática para ajustarse dinámicamente a los niveles de demanda, así como emplear bases de datos que soporten replicación y sharding para manejar grandes volúmenes de archivos.
+## Preocupación 2: Seguridad
 
-4.- Identificación de trade-offs y riesgos asociados:
-Desempeño vs. Seguridad: Hay un claro trade-off entre mantener un alto nivel de seguridad y asegurar un buen desempeño. El uso de encriptación fuerte en los datos puede ralentizar el proceso de lectura de los archivos DICOM. Un riesgo asociado es que, si no se maneja correctamente, la seguridad podría afectar la experiencia de usuario, haciéndola lenta, lo que podría frustrar a los usuarios. Sin embargo, descuidar la seguridad para mejorar el desempeño puede traer graves consecuencias legales y de privacidad.
+Los archivos DICOM contienen información médica confidencial, por lo que la seguridad es una prioridad para el cliente. Es necesario garantizar la autenticidad, integridad y privacidad de estos datos.
 
-Escalabilidad vs. Complejidad de Arquitectura: El diseño para escalabilidad puede aumentar la complejidad del sistema, lo que requerirá más esfuerzo de mantenimiento y monitoreo. Decisiones como implementar microservicios o desplegar la aplicación en una infraestructura distribuida pueden ser costosas en términos de tiempo y recursos. El riesgo es que una solución demasiado compleja puede ser difícil de manejar para el equipo de desarrollo, lo que puede afectar la agilidad de futuras implementaciones o actualizaciones.
+Exponer datos sensibles en una aplicación web trae riesgos, por lo que se deben tomar decisiones que incluyan la encriptación de los datos, tanto mientras se transmiten como cuando están guardados. También es clave tener un sistema de autenticación robusto, control de acceso según el rol del usuario, y posiblemente algún sistema de auditoría para registrar las actividades. Usar tecnologías como HTTPS y cifrado es fundamental para proteger la información.
 
-Usabilidad vs. Robustez de Seguridad: Implementar controles de acceso y autenticación fuertes puede complicar la experiencia del usuario, requiriendo múltiples autenticaciones o haciendo el proceso de acceso más engorroso. El riesgo es que, si los usuarios consideran el proceso demasiado complicado, podrían buscar maneras de evadir los controles o abandonar la aplicación.
+Si la aplicación no utiliza una conexión segura (HTTPS) o un sistema de autenticación confiable, podría ser vulnerable a ataques. Para solucionarlo, sería necesario encriptar los archivos DICOM y establecer un sistema de autenticación más fuerte, como la autenticación multifactor.
+
+---
+
+## Preocupación 3: Escalabilidad
+
+El cliente espera que, con el tiempo, la cantidad de usuarios y archivos DICOM crezca, por lo que necesita que la aplicación pueda manejar ese aumento sin que el rendimiento se vea afectado.
+
+La arquitectura de la aplicación debe estar preparada para soportar más tráfico y archivos sin fallar. Esto puede requerir el uso de sistemas distribuidos, balanceadores de carga y la posibilidad de aumentar la capacidad de la aplicación sin comprometer el rendimiento, lo que se conoce como escalabilidad horizontal.
+
+Si el diseño actual no considera esta capacidad de crecer, la aplicación podría fallar bajo una alta demanda. Sería ideal usar servicios en la nube que se adapten automáticamente a la cantidad de usuarios, así como bases de datos que puedan manejar grandes volúmenes de archivos de manera eficiente.
+
+### **Trade-off**
+
+**Escalabilidad vs. Complejidad del sistema**: Diseñar la aplicación para que pueda crecer fácilmente puede hacer que el sistema sea más complejo, lo que requerirá más esfuerzo para mantenerlo y monitorearlo. Tomar decisiones como usar microservicios o distribuir la infraestructura puede ser costoso en términos de tiempo y recursos. El riesgo es que, si el sistema se vuelve demasiado complicado, el equipo de desarrollo podría tener problemas para gestionarlo, afectando la capacidad de implementar nuevas actualizaciones de forma ágil.
+
+---
