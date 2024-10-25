@@ -30,3 +30,4 @@ Elementos trabajados:
 * [Descomposición HU2 (Autentificación)](Descomposicion-HU2)
 * [Casos de prueba](Casos-de-prueba)
 * [Concerns](Concerns)
+* [Evaluación hito 3 y _rationale_](Concerns)
