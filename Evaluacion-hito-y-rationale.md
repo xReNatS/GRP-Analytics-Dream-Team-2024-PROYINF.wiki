@@ -1,5 +1,7 @@
 ## Evaluación desarrollo de pruebas diseñadas en hito 3
-____
+* En el proceso de pruebas que se desarrollo en el hito anterior para el login de la página, se diseñaron casos de prueba para una validación tanto exitosa como errónea. Se realizaron pruebas de usuario con credenciales correctas, verificando que pudieran acceder exitosamente al sistema, y pruebas de usuario con credenciales incorrectas, evitando que este pueda acceder si sus credenciales no son válidas.
+* Los resultados de las pruebas fueron exitosos, ya que todas las validaciones funcionaron según lo esperado. El sistema manejó de buena manera los casos de error y éxito.
+* Se demostró que la estructura del sistema es correcta para la gestión del flujo de autenticación, teniendo en cuenta los casos de prueba implementados, ya que para mejorar y optimizar la gestión del login se necesitan medidas de seguridad adicionales, como lo es el bloqueo de cuenta luego de 5 intentos y el evitar los usuarios repetidos.
 
 ## Modificaciones y _rationale_
 ### Modificaciones realizadas
