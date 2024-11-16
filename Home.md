@@ -31,3 +31,4 @@ Elementos trabajados:
 * [Casos de prueba](Casos-de-prueba)
 * [Concerns](Concerns)
 * [Evaluación hito 3 y _rationale_](Evaluacion-hito-y-rationale)
+* [Pruebas de carga con Apache JMeter](Pruebas-de-carga-con-Apache-JMeter)
