@@ -32,4 +32,4 @@ Elementos trabajados:
 * [Concerns](Concerns)
 * [Evaluación hito 3 y _rationale_](Evaluacion-hito-y-rationale)
 * [Pruebas de carga con Apache JMeter](Pruebas-de-carga-con-Apache-JMeter)
-* [Iteración de estimación de HU](Iteración-de estimación-de-HU)
+* [Iteración de estimación de HU](Iteración-de-estimación-de-HU)
