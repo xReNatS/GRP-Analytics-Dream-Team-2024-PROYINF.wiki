@@ -14,7 +14,6 @@ Elementos trabajados:
 * [Stack de desarrollo](Stack-de-desarrollo)
 * [Servicios](Servicios)
 * [Resultados finales](Resultados-Finales)
-* [Iteración de estimación de HU](Iteración-de estimación-de-HU)
 
 ## Parte 2
 
@@ -33,3 +32,4 @@ Elementos trabajados:
 * [Concerns](Concerns)
 * [Evaluación hito 3 y _rationale_](Evaluacion-hito-y-rationale)
 * [Pruebas de carga con Apache JMeter](Pruebas-de-carga-con-Apache-JMeter)
+* [Iteración de estimación de HU](Iteración-de estimación-de-HU)
