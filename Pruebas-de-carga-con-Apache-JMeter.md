@@ -25,7 +25,7 @@ _**El request del login a estudiar corresponde a "HTTP Request", el resto son de
 ### Resultados:
 #### Prueba 1: 
 ![100 - 30 AV](https://github.com/user-attachments/assets/9aa2a264-4ec4-4ced-a91e-91cc15507a3b)
-#### [Gráfico prueba 1 (100 users - 30 s)](../loadtests/Response-Time-Graph-100-30.png)
+#### [Gráfico prueba 1 (100 users - 30 s)](../loadtests/)
 La prueba comenzó con tiempos de respuesta bajos (360 ms aprox.) y rápidamente alcanzó un pico cercano a los 660 ms. Posteriormente, se estabilizó en torno a los 480 ms, con picos ocasionales que llegaron a los 540-600 ms.  
 El sistema manejó la carga moderada con tiempos de respuesta consistentes y debajo del umbral de 1 segundo.
 
@@ -37,7 +37,7 @@ Bajo una carga alta el sistema mostró signos de estrés, aunque mantuvo el rend
 
 #### Prueba 3:
 ![600 - 90 AV](https://github.com/user-attachments/assets/cea7f1b0-f858-4421-b24c-2f688bab9b07)
-#### [Gráfico prueba 3 (600 users - 90 s)](../loadtests/Response-Time-Graph-100-30.png)
+#### [Gráfico prueba 3 (600 users - 90 s)](https://github.com/xReNatS/GRP-Analytics-Dream-Team-2024-PROYINF/blob/main/loadtests/Response-Time-Graph-100-30.png)
 Al inicio, los tiempos fueron bajos (200 ms aprox.) pero rápidamente alcanzaron un rango de 400-600 ms. A la mitad de la prueba, los tiempos comenzaron a superar consistentemente los 1000 ms con picos máximos de hasta 1200 ms. En los últimos segundos de ejecución, los tiempos fluctuaron entre 600 y 1000 ms, con picos puntuales.  
 El sistema alcanzó su punto de saturación durante esta prueba, mostrando tiempos de respuesta superiores a 1 segundo en múltiples ocasiones, marcando el límite actual del sistema.
 
