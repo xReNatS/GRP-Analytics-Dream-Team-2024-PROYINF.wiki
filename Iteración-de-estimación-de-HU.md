@@ -18,7 +18,7 @@ Nivel 9: Nuestra aplicación hasta ahora había soportado visualizar solo una im
 
 ### Versión actualizada:
 
-Puesto que no fuimos capaces de implementarlo en el desarrollo del proyecto, mantenemos el nivel de dificultad planteado en la versión anterior.
+Nivel 9: Puesto que no fuimos capaces de implementarlo en el desarrollo del proyecto, mantenemos el nivel de dificultad planteado en la versión anterior.
 
 ## Historia de usuario 4 (Herramientas de medición anatómica):
 ### Versión anterior: 
