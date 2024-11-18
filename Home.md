@@ -14,6 +14,7 @@ Elementos trabajados:
 * [Stack de desarrollo](Stack-de-desarrollo)
 * [Servicios](Servicios)
 * [Resultados finales](Resultados-Finales)
+* [Iteración de estimación de HU](Iteración-de estimación-de-HU)
 
 ## Parte 2
 
